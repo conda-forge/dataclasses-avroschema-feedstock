@@ -1,13 +1,13 @@
 {% set name = "dataclasses-avroschema" %}
-{% set version = "0.68.1" %}
+{% set version = "0.71.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dataclasses_avroschema-{{ version }}.tar.gz
-  sha256: ac2e794ed37ec76bf4c7e57ea4bbb2d02894f90a021378ffbdfc338d0a4338cd
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dataclasses_avroschema-{{ version }}.tar.gz
+  sha256: ca3e57c4471733a1a8937af1b2cc0746e51e97987b22e84169edb29a2c608ecf
 
 build:
   noarch: python
