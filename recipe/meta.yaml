@@ -1,13 +1,14 @@
 {% set name = "dataclasses-avroschema" %}
-{% set version = "0.68.1" %}
+{% set version = "0.71.9" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dataclasses_avroschema-{{ version }}.tar.gz
-  sha256: ac2e794ed37ec76bf4c7e57ea4bbb2d02894f90a021378ffbdfc338d0a4338cd
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dataclasses_avroschema-{{ version }}.tar.gz
+  sha256: ca3e57c4471733a1a8937af1b2cc0746e51e97987b22e84169edb29a2c608ecf
 
 build:
   noarch: python
@@ -23,15 +24,15 @@ requirements:
     - python >={{ python_min }},<4.0.0
     - fastavro >=1.7.3,<2.0.0
     - dacite >=1.8.0,<2.0.0
-    - casefy >=0.1.7,<0.2.0
+    - casefy >=1.0.0,<2.0.0
     - typing-extensions >=4.2.0,<5.0.0
-    - python-dateutil >=2.7.0,<3.0.0
+    - python-dateutil >=2.7,<5
     - inflection >=0.5.1,<0.6.0
   run_constrained:
-    - faker >=26.0.0,<27.0.0
+    - faker >=26.0.0,<41.0.0
     - faust-streaming >=0.10.11,<0.12.0
     - pydantic >=2.4.2,<3.0.0
-    - dc-avro >=0.6.4,<0.9.0
+    - dc-avro >=0.6.4
 
 test:
   imports:
